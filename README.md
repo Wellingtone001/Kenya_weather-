@@ -2,6 +2,12 @@
 
 [![Kenya Weather Daily ETL Pipeline](https://github.com/Wellingtone001/Kenya_weather-/actions/workflows/etl_pipeline.yml/badge.svg)](https://github.com/Wellingtone001/Kenya_weather-/actions/workflows/etl_pipeline.yml)
 
+ Live Interactive Dashboard
+[![Streamlit App](https://streamlit.io)](https://weather3b.streamlit.app/)
+
+[Launch the Kenya Weather ETL Dashboard](https://weather3b.streamlit.app/)
+
+
 Automated Data Ingestion | Python | Snowflake | ETL | Cloud | CI/CD
 
 An end-to-end cloud data engineering pipeline that collects hourly weather forecast data for five major Kenyan cities, transforms raw meteorological data into standardized analytical records, and loads the data into Snowflake for downstream analytics.
